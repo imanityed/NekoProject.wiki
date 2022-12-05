@@ -1,1 +1,1 @@
-🐾NekoProject (ฅ>ω<*ฅ)
+[🐾NekoProject (ฅ>ω<*ฅ)](https://github.com/imanityed/NekoProject/wiki/)
