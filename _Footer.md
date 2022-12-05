@@ -1,1 +1,0 @@
-# [环境配置](https://github.com/imanityed/NekoProject/wiki/1.-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
