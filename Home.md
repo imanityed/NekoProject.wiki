@@ -1,7 +1,7 @@
 # NekoProject 部署文档
 - **本文档内容大小写敏感。**
 - **仅限使用本文档中指定的 Shell ，不可混用。**
-- **默认密码为 "Neko" 。**
+- **本文档默认AES密钥为 "Neko" 。**
 
 ## 文档目录
 ### [01. 配置虚拟化环境](https://github.com/imanityed/NekoProject/wiki/01.-%E9%85%8D%E7%BD%AE%E8%99%9A%E6%8B%9F%E5%8C%96%E7%8E%AF%E5%A2%83)
